@@ -1,0 +1,117 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color:#ddcfd6db;
+}
+header{
+ background-color:#2e2327;
+ display: flex;
+ justify-content: space-between;
+ height: 100px;
+ align-items: center;
+ position: sticky;
+ font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
+ 
+}
+#logo{
+    width: 95px;
+    height: 80px;
+    margin: 10px 10px;
+    border: white;
+}
+ul{
+    display: flex;
+    list-style-type: none;
+    
+}
+ul li a{  
+    font-size: 20px;
+    text-decoration: none;
+    color:#A80038; 
+    padding: 10px;
+    margin-left:20px;
+    padding-right: 80px;
+    transition: 1s;
+    
+}
+ul li a:hover{
+    color: black;
+    background-color:#ddddddec;
+    font-size: 25px;
+}
+#motos{
+    width:50%;    
+    margin-left: 150px;
+    margin-top: -650px;
+}
+figure{
+    display: flex;
+    
+    
+}
+#motosimg{
+    width: 50%;
+    transition:1s;
+    box-shadow: 0 0 30px gray;
+}
+#motosimg:hover{
+    transform: scale(1.1);
+    filter: drop-shadow(0  10px #A80038);
+}
+
+#video{
+   margin-left:70%;
+   background-color:#A80038;
+   width:30%;
+   height: 700px;
+   text-align: center;
+}
+iframe{
+    height: 550px; 
+    width: 450px;
+}
+
+#iconos a{
+    padding: 20px;
+    padding-left:20px;
+    font-size: 15px;
+    text-decoration: none;
+    color: white;
+    display: flex;
+    gap: 5px;
+    transition: 1s;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+#iconos a:hover{
+    background-color: #222831;
+    color: #a2c8d3;
+    transform: scale(1.1);
+}
+#iconos{
+    background-color: #fe3276;
+    display: flex;
+    bottom: 0;
+    margin-top:130px;
+}
+footer{
+    justify-content: flex-end;
+    background-color: #2e2327;
+    height: 150px;
+    bottom: 0;
+    position: fixed;
+    width: 100%;
+}
+#p{
+    font-size: 60px;
+    color: white;
+    padding: 40px;
+    font-family: letra;
+}
+
+@font-face {
+    font-family: letra;
+    src: url(letra/Birds\ of\ Paradise\ ©\ PERSONAL\ USE\ ONLY.ttf);
+}
